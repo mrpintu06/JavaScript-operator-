@@ -1,4 +1,4 @@
-/**  let i = 0;
+let i = 0;
 while(i<=125){
     console.log(i);
     i++;
@@ -12,5 +12,3 @@ while(n>0){
 
 }
 console.log(count);
-*/
-
